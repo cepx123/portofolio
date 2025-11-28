@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cepxdev</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-code"></i>
+                <span>yosep.s</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#music" class="nav-link">Music</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section id="home" class="hero">
+        <div class="stars"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <!-- FOTO DI ATAS (Mobile First) -->
+                <div class="hero-image-wrapper">
+                    <div class="floating-card">
+                        <img src="cepx.jpg" alt="Profile" class="profile-img">
+                        <div class="card-border"></div>
+                    </div>
+                </div>
+
+                <!-- TEXT CONTENT -->
+                <div class="hero-text">
+                    <div class="greeting">
+                        <span class="wave">👋</span>
+                        <p>Halo, Selamat Datang!</p>
+                    </div>
+                    <h1 class="hero-title">
+                        <span class="word">cepx</span>
+                        <span class="word">adalah</span>
+                        <span class="word">Developer</span>
+                    </h1>
+                    <p class="hero-subtitle">Creative Developer & Designer</p>
+                    <p class="hero-desc">Menciptakan pengalaman digital yang memukau dengan kode dan kreativitas yang luar biasa</p>
+                    
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary" onclick="scrollToSection('about')">
+                            <span>Lihat Portfolio</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                        <button class="btn btn-secondary" onclick="scrollToSection('contact')">
+                            <span>Hubungi Saya</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+
+                    <!-- SOCIAL QUICK LINKS -->
+                    <div class="social-quick">
+                        <a href="https://www.instagram.com/cepp28_?igsh=MWRwMTZ6dWx6ODc2Mg==" target="_blank" class="social-quick-link" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="https://wa.me/6281295588825" target="_blank" class="social-quick-link" title="WhatsApp">
+                            <i class="fab fa-whatsapp"></i>
+                        </a>
+                        <a href="https://github.com/YOUR_USERNAME" target="_blank" class="social-quick-link" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="mailto:ccep8046@email.com" class="social-quick-link" title="Email">
+                            <i class="fas fa-envelope"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SCROLL INDICATOR -->
+        <div class="scroll-indicator">
+            <span>Scroll untuk lanjut</span>
+            <div class="mouse">
+                <div class="wheel"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Tentang Saya</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="about-content">
+                <!-- ABOUT TEXT -->
+                <div class="about-text">
+                    <div class="text-block fade-in-on-scroll">
+                        <h3>👨‍💻 Siapa Saya?</h3>
+                        <p>Saya adalah seorang developer dan designer yang passionate dalam menciptakan solusi digital inovatif. Dengan pengalaman lebih dari 1 bulan aje, saya telah membantu ratusan klien mewujudkan visi mereka menjadi kenyataan.</p>
+                    </div>
+
+                    <div class="text-block fade-in-on-scroll" style="--delay: 0.2s">
+                        <h3>🎯 Spesialisasi</h3>
+                        <p>Web Development • UI/UX Design • Frontend Development • Full Stack Development • Motion Design • Responsive Web</p>
+                    </div>
+
+                    <div class="text-block fade-in-on-scroll" style="--delay: 0.4s">
+                        <h3>💡 Filosofi Kerja</h3>
+                        <p>Saya percaya bahwa desain yang baik bukan hanya tentang estetika, tetapi juga tentang fungsionalitas dan pengalaman pengguna yang optimal.</p>
+                    </div>
+                </div>
+
+                <!-- ABOUT IMAGE -->
+                <div class="about-image fade-in-on-scroll" style="--delay: 0.1s">
+                    <div class="image-wrapper">
+                        <img src="anjay.jpg" alt="About">
+                        <div class="image-overlay"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- STATS -->
+            <div class="stats-section">
+                <div class="stat-item fade-in-on-scroll" style="--delay: 0.1s">
+                    <div class="stat-icon">
+                        <i class="fas fa-briefcase"></i>
+                    </div>
+                    <div class="stat-number counter" data-target="50">0</div>
+                    <div class="stat-label">Projects</div>
+                </div>
+
+                <div class="stat-item fade-in-on-scroll" style="--delay: 0.2s">
+                    <div class="stat-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <div class="stat-number counter" data-target="100">0</div>
+                    <div class="stat-label">Happy Clients</div>
+                </div>
+
+                <div class="stat-item fade-in-on-scroll" style="--delay: 0.3s">
+                    <div class="stat-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <div class="stat-number counter" data-target="5">0</div>
+                    <div class="stat-label">Years Experience</div>
+                </div>
+
+                <div class="stat-item fade-in-on-scroll" style="--delay: 0.4s">
+                    <div class="stat-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <div class="stat-number counter" data-target="15">0</div>
+                    <div class="stat-label">Awards</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== SKILLS SECTION ===== -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Skills & Tools</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="skills-grid">
+                <!-- Frontend -->
+                <div class="skill-card fade-in-on-scroll" style="--delay: 0.1s">
+                    <div class="skill-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>Frontend</h3>
+                    <p class="skill-desc">Membuat interface yang indah dan responsif</p>
+                    <div class="skill-tags">
+                        <span class="tag">HTML5</span>
+                        <span class="tag">CSS3</span>
+                        <span class="tag">JavaScript</span>
+                        <span class="tag">React</span>
+                        <span class="tag">Vue.js</span>
+                    </div>
+                </div>
+
+                <!-- Backend -->
+                <div class="skill-card fade-in-on-scroll" style="--delay: 0.2s">
+                    <div class="skill-icon">
+                        <i class="fas fa-server"></i>
+                    </div>
+                    <h3>Backend</h3>
+                    <p class="skill-desc">Logika server dan database management</p>
+                    <div class="skill-tags">
+                        <span class="tag">Node.js</span>
+                        <span class="tag">Python</span>
+                        <span class="tag">PHP</span>
+                        <span class="tag">MongoDB</span>
+                        <span class="tag">MySQL</span>
+                    </div>
+                </div>
+
+                <!-- Design -->
+                <div class="skill-card fade-in-on-scroll" style="--delay: 0.3s">
+                    <div class="skill-icon">
+                        <i class="fas fa-palette"></i>
+                    </div>
+                    <h3>Design</h3>
+                    <p class="skill-desc">UI/UX dan visual design profesional</p>
+                    <div class="skill-tags">
+                        <span class="tag">Figma</span>
+                        <span class="tag">Adobe XD</span>
+                        <span class="tag">Photoshop</span>
+                        <span class="tag">UI/UX</span>
+                        <span class="tag">Branding</span>
+                    </div>
+                </div>
+
+                <!-- Tools -->
+                <div class="skill-card fade-in-on-scroll" style="--delay: 0.4s">
+                    <div class="skill-icon">
+                        <i class="fas fa-tools"></i>
+                    </div>
+                    <h3>Tools</h3>
+                    <p class="skill-desc">Tools dan platform development</p>
+                    <div class="skill-tags">
+                        <span class="tag">Git</span>
+                        <span class="tag">Docker</span>
+                        <span class="tag">VS Code</span>
+                        <span class="tag">Webpack</span>
+                        <span class="tag">CI/CD</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PROGRESS BARS -->
+            <div class="progress-section">
+                <h3 class="progress-title fade-in-on-scroll">Proficiency Level</h3>
+                
+                <div class="progress-item fade-in-on-scroll" style="--delay: 0.1s">
+                    <div class="progress-header">
+                        <span>Web Development</span>
+                        <span class="progress-percent">95%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 95%"></div>
+                    </div>
+                </div>
+
+                <div class="progress-item fade-in-on-scroll" style="--delay: 0.2s">
+                    <div class="progress-header">
+                        <span>UI/UX Design</span>
+                        <span class="progress-percent">88%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 88%"></div>
+                    </div>
+                </div>
+
+                <div class="progress-item fade-in-on-scroll" style="--delay: 0.3s">
+                    <div class="progress-header">
+                        <span>JavaScript</span>
+                        <span class="progress-percent">92%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 92%"></div>
+                    </div>
+                </div>
+
+                <div class="progress-item fade-in-on-scroll" style="--delay: 0.4s">
+                    <div class="progress-header">
+                        <span>Problem Solving</span>
+                        <span class="progress-percent">90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 90%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MUSIC SECTION ===== -->
+    <section id="music" class="music">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Playlist Favorit</h2>
+                <div class="title-underline"></div>
+            </div>
+
+            <div class="music-content">
+                <!-- Spotify Embed -->
+                <div class="spotify-player fade-in-on-scroll">
+                    <iframe style="border-radius:12px" src="https://open.spotify.com/playlist/6CIZvB0sx9zlp8qX6zRdQV?si=6ebXm0-ITfmhb_VRh8_eHQ" width="100%" height="380" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                </div>
+                
+                <!-- Music Stats -->
+                <div class="music-stats">
+                    <div class="music-stat fade-in-on-scroll" style="--delay: 0.1s">
+                        <div class="music-stat-icon">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <h4>🎵 Lagu Favorit</h4>
+                        <p>Lofi Hip Hop Beats</p>
+                    </div>
+
+                    <div class="music-stat fade-in-on-scroll" style="--delay: 0.2s">
+                        <div class="music-stat-icon">
+                            <i class="fas fa-compact-disc"></i>
+                        </div>
+                        <h4>🎧 Genre</h4>
+                        <p>Lo-Fi, Indie, Electronic</p>
+                    </div>
+
+                    <div class="music-stat fade-in-on-scroll" style="--delay: 0.3s">
+                        <div class="music-stat-icon">
+                            <i class="fas fa-headphones"></i>
+                        </div>
+                        <h4>⏱️ Total Listening</h4>
+                        <p>500+ Hours</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Hubungi Saya</h2>
+                <div class="title-underline"></div>
+                <p class="section-desc">Pilih cara yang paling nyaman untuk menghubungi saya</p>
+            </div>
+
+            <div class="social-grid">
+                <!-- Instagram -->
+                <a href="https://www.instagram.com/cepp28_?igsh=MWRwMTZ6dWx6ODc2Mg==" target="_blank" class="social-card instagram fade-in-on-scroll" style="--delay: 0.1s">
+                    <div class="social-card-content">
+                        <div class="social-icon">
+                            <i class="fab fa-instagram"></i>
+                        </div>
+                        <h3>Instagram</h3>
+                        <p>@cepp28</p>
+                        <div class="social-hover">Kunjungi →</div>
+                    </div>
+                </a>
+
+                <!-- WhatsApp -->
+                <a href="https://wa.me/6281295588825" target="_blank" class="social-card whatsapp fade-in-on-scroll" style="--delay: 0.2s">
+                    <div class="social-card-content">
+                        <div class="social-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <h3>WhatsApp</h3>
+                        <p>kepo bet lu</p>
+                        <div class="social-hover">Chat →</div>
+                    </div>
+                </a>
+
+                <!-- LinkedIn -->
+                <a href="https://linkedin.com/in/YOUR_PROFILE" target="_blank" class="social-card linkedin fade-in-on-scroll" style="--delay: 0.3s">
+                    <div class="social-card-content">
+                        <div class="social-icon">
+                            <i class="fab fa-linkedin"></i>
+                        </div>
+                        <h3>LinkedIn</h3>
+                        <p>Your Name</p>
+                        <div class="social-hover">Connect →</div>
+                    </div>
+                </a>
+
+                <!-- GitHub -->
+                <a href="https://github.com/YOUR_USERNAME" target="_blank" class="social-card github fade-in-on-scroll" style="--delay: 0.4s">
+                    <div class="social-card-content">
+                        <div class="social-icon">
+                            <i class="fab fa-github"></i>
+                        </div>
+                        <h3>GitHub</h3>
+                        <p>YOUR_USERNAME</p>
+                        <div class="social-hover">Follow →</div>
+                    </div>
+                </a>
+
+                <!-- Email -->
+                <a href="mailto:ccep8046@gmail.com" class="social-card email fade-in-on-scroll" style="--delay: 0.5s">
+                    <div class="social-card-content">
+                        <div class="social-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <h3>Email</h3>
+                        <p>ccep8046@gmail.com</p>
+                        <div class="social-hover">Send →</div>
+                    </div>
+                </a>
+
+                <!-- Twitter -->
+                <a href="https://twitter.com/YOUR_USERNAME" target="_blank" class="social-card twitter fade-in-on-scroll" style="--delay: 0.6s">
+                    <div class="social-card-content">
+                        <div class="social-icon">
+                            <i class="fab fa-twitter"></i>
+                        </div>
+                        <h3>Twitter</h3>
+                        <p>@teboga twiter ah</p>
+                        <div class="social-hover">Follow →</div>
+                    </div>
+                </a>
+            </div>
+
+    <!-- CONTACT FORM -->
+<div class="contact-form-wrapper fade-in-on-scroll">
+    <h3>Atau Kirim Pesan Langsung</h3>
+    <form class="contact-form" id="contactForm" action="mailto:ccep8046@gmail.com" method="POST">
+        <div class="form-group">
+            <input type="text" name="nama" placeholder="Nama Anda" required>
+        </div>
+        <div class="form-group">
+            <input type="email" name="email" placeholder="Email Anda" required>
+        </div>
+        <div class="form-group">
+            <textarea name="pesan" placeholder="Pesan Anda" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary">
+            <span>Kirim Pesan</span>
+            <i class="fas fa-paper-plane"></i>
+        </button>
+    </form>
+</div>
+
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Your Name</h4>
+                    <p>Creative Developer & Designer</p>
+                    <p class="footer-desc">Menciptakan solusi digital yang memukau</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#skills">Skills</a></li>
+                        <li><a href="#music">Music</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Follow Me</h4>
+                    <div class="footer-socials">
+                        <a href="#" class="footer-social" title="Instagram">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="footer-social" title="GitHub">
+                            <i class="fab fa-github"></i>
+                        </a>
+                        <a href="#" class="footer-social" title="LinkedIn">
+                            <i class="fab fa-linkedin"></i>
+                        </a>
+                        <a href="#" class="footer-social" title="Twitter">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 cepxdev. All rights reserved. | Made with <span class="heart">❤️</span></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
